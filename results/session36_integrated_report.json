@@ -1,0 +1,78 @@
+{
+    "session": 36,
+    "title": "Integrated Demonstration and Engineering Review",
+    "fixture_source": "Session 35 existing educational fixture",
+    "frozen_queries": [
+        "wireless headphones",
+        "bluetooth earbuds",
+        "gaming headset"
+    ],
+    "catalogue": {
+        "unique_products": 8,
+        "duplicate_records_skipped": 1,
+        "catalogue_version": 2,
+        "old_version_stock_P101": 10,
+        "current_stock_P101": 7
+    },
+    "filtered_hybrid_results": [
+        "P101",
+        "P108",
+        "P105",
+        "P102",
+        "P106"
+    ],
+    "analytics": {
+        "total_searches": 4,
+        "unique_queries": 4,
+        "successful_searches": 3,
+        "zero_result_searches": 1,
+        "success_rate": 75.0,
+        "zero_result_rate": 25.0
+    },
+    "evaluation": {
+        "baseline": {
+            "mean_mrr_at_5": 1.0,
+            "mean_ndcg_at_5": 0.6442443988849885,
+            "average_latency_ms": 0.04046666666666667
+        },
+        "lexical": {
+            "mean_mrr_at_5": 1.0,
+            "mean_ndcg_at_5": 0.7706587875638409,
+            "average_latency_ms": 0.02526666666666667
+        },
+        "vector": {
+            "mean_mrr_at_5": 1.0,
+            "mean_ndcg_at_5": 1.0,
+            "average_latency_ms": 0.005066666666666666
+        },
+        "hybrid": {
+            "mean_mrr_at_5": 1.0,
+            "mean_ndcg_at_5": 0.9785031753809466,
+            "average_latency_ms": 0.059699999999999996
+        },
+        "reranked": {
+            "mean_mrr_at_5": 1.0,
+            "mean_ndcg_at_5": 0.9128712494852179,
+            "average_latency_ms": 0.07513333333333333
+        }
+    },
+    "acceptance_checks": {
+        "Catalogue imported": true,
+        "Duplicate import skipped": true,
+        "Stock update applied": true,
+        "Old version preserved": true,
+        "Filtered search respects category and price": true,
+        "Event replay completed": true,
+        "All retrieval variants evaluated": true
+    },
+    "acceptance_passed": 7,
+    "acceptance_total": 7,
+    "limitations": [
+        "This is a local educational simulation.",
+        "The frozen queries and relevance labels are reused from Session 35.",
+        "The evaluation fixture is small and is not an independent production held-out dataset.",
+        "Reranker scores are supplied tutorial scores, not scores from a trained cross-encoder.",
+        "Latency is measured locally and is not a production benchmark.",
+        "Event replay uses a small in-memory event fixture."
+    ]
+}

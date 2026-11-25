@@ -1,0 +1,32 @@
+product_id,title,description,category,price,stock,version
+P001,HP Laptop,Lightweight laptop for programming,Laptops,55000,10,1
+P002,Dell Laptop,High performance laptop for coding,Laptops,60000,8,1
+P003,Lenovo Laptop,Portable computer for students,Laptops,48000,12,1
+P004,Apple MacBook,Premium laptop for software development,Laptops,90000,5,1
+P005,Acer Laptop,Budget laptop for daily work,Laptops,42000,15,1
+P006,Wireless Mouse,Wireless mouse for laptop,Accessories,800,25,1
+P007,Keyboard,Mechanical keyboard for programming,Accessories,2500,20,1
+P008,Monitor,Full HD monitor for office,Accessories,12000,7,1
+P009,USB Hub,USB hub for laptop connectivity,Accessories,1500,18,1
+P010,Laptop Stand,Adjustable stand for laptop,Accessories,1000,0,1
+P011,Python Book,Python programming learning book,Books,600,30,1
+P012,Java Book,Java programming reference book,Books,750,22,1
+P013,Data Structures Book,Algorithms and data structures textbook,Books,900,14,1
+P014,AI Book,Artificial intelligence introduction book,Books,1100,9,1
+P015,ML Book,Machine learning practical guide,Books,1300,11,1
+P016,Smartphone,Android smartphone with 128GB storage,Phones,25000,6,1
+P017,Tablet,Portable tablet for learning,Phones,18000,4,1
+P018,Headphones,Wireless headphones with microphone,Accessories,3500,13,1
+P019,Power Bank,Portable power bank for phone,Accessories,2000,16,1
+P020,Webcam,HD webcam for online meetings,Accessories,2800,3,1
+P021,Wireless Bluetooth Headphones,Wireless headphones with clear sound,Electronics,1499,25,1
+P022,Smart Watch,Smart watch with fitness tracking,Electronics,2499,18,1
+P023,USB C Fast Charger,Fast charging adapter for compatible devices,Accessories,599,40,1
+P024,Mechanical Keyboard,Mechanical keyboard for typing and gaming,Accessories,1899,15,1
+P025,Wireless Mouse,Wireless mouse with adjustable sensitivity,Accessories,799,30,1
+P026,Python Programming Book,Beginner friendly Python programming guide,Books,499,20,1
+P027,Data Structures Book,Data structures and algorithms learning book,Books,650,12,1
+P028,Android Smartphone,Smartphone with large display and long battery life,Phones,12999,10,1
+P029,Laptop Stand,Adjustable laptop stand for desk use,Accessories,999,22,1
+P030,Portable Bluetooth Speaker,Compact portable speaker with wireless audio,Electronics,1799,16,1
+

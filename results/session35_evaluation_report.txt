@@ -1,0 +1,15 @@
+SESSION 35: DISTRIBUTED RETRIEVAL EVALUATION
+============================================================
+
+Mean MRR@5: 1.000
+Mean NDCG@5: 0.856
+Average latency: 0.190 ms
+
+A/B Experiment:
+Group A users: 56
+Group B users: 44
+
+Query rankings:
+wireless headphones: ['P108', 'P101', 'P102', 'P107', 'P106', 'P105', 'P104']
+bluetooth earbuds: ['P108', 'P101', 'P102', 'P106', 'P105']
+gaming headset: ['P101', 'P107', 'P103', 'P104']
