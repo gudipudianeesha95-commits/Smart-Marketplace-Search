@@ -29,4 +29,17 @@ P027,Data Structures Book,Data structures and algorithms learning book,Books,650
 P028,Android Smartphone,Smartphone with large display and long battery life,Phones,12999,10,1
 P029,Laptop Stand,Adjustable laptop stand for desk use,Accessories,999,22,1
 P030,Portable Bluetooth Speaker,Compact portable speaker with wireless audio,Electronics,1799,16,1
+product_id,title,description,category,price,stock,version
+P031,Classic Analog Watch,Stainless steel analog wristwatch with elegant dial and adjustable strap,Watches,2499,25,1
+P032,Premium Smart Watch,Smartwatch with fitness tracking notifications and heart rate monitoring,Watches,3999,18,1
+P033,Minimalist Leather Watch,Classic minimalist watch with leather strap for everyday use,Watches,1899,30,1
+P034,Sport Digital Watch,Digital sports watch with stopwatch alarm and water resistant design,Watches,1599,22,1
+P035,USB Condenser Microphone,USB condenser microphone for recording streaming and online meetings,Microphones,2999,15,1
+P036,Professional Studio Microphone,Studio microphone for podcasting voice recording and content creation,Microphones,5499,10,1
+P037,Wireless Lavalier Microphone,Compact wireless clip-on microphone for video recording and interviews,Microphones,3499,20,1
+P038,Desktop Podcast Microphone,Desktop microphone with adjustable stand for podcast and voice recording,Microphones,2199,16,1
+P039,Portable Bluetooth Speaker,Portable wireless speaker with clear sound and rechargeable battery,Speakers,1999,28,1
+P040,Premium Party Speaker,Powerful Bluetooth party speaker with deep bass and enhanced audio,Speakers,6499,12,1
+P041,Compact Desktop Speaker,Compact stereo speakers for computers laptops and home desks,Speakers,1499,24,1
+P042,Smart Home Speaker,Wireless smart speaker for music playback and home audio,Speakers,4299,14,1
 
